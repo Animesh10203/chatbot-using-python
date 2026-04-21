@@ -1,0 +1,4 @@
+# No external dependencies required!
+# This chatbot runs on Python 3.6+ standard library only.
+# Optional extras (not required):
+# flask  # If you want to use Flask instead of built-in HTTP server
